@@ -1,0 +1,22 @@
+# Build outputs
+build/
+apk/build/
+frontend/libs/
+frontend/obj/
+*.apk
+*.so
+*.a
+*.kpm
+
+# Local SDK/NDK configuration and debug signing keys
+local.properties
+sdk.dir
+ndk.dir
+debug.keystore
+*.jks
+*.keystore
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
